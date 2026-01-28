@@ -1,0 +1,29 @@
+{
+  "name": "understand_basic_node_js",
+  "version": "1.0.0",
+  "description": "A comprehensive Node.js learning project with detailed examples and comments",
+  "main": "data/server.js",
+  "scripts": {
+    "start": "node data/server.js",
+    "server": "node data/server.js",
+    "example:modules": "node examples/01-modules.js",
+    "example:filesystem": "node examples/02-filesystem.js",
+    "example:http": "node examples/03-http-server.js",
+    "example:async": "node examples/04-async-basics.js",
+    "example:eventloop": "node examples/05-event-loop.js",
+    "example:using-modules": "node examples/06-using-modules.js",
+    "example:all": "node examples/01-modules.js && node examples/02-filesystem.js && node examples/04-async-basics.js && node examples/05-event-loop.js && node examples/06-using-modules.js"
+  },
+  "keywords": [
+    "nodejs",
+    "learning",
+    "tutorial",
+    "express",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
